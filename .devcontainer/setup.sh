@@ -5,7 +5,7 @@ set -euxo pipefail
 NODE_VERSION=24.24.0
 
 # renovate: datasource=github-releases depName=anomalyco/opencode packageName=anomalyco/opencode
-OPENCODE_VERSION=1.19.6
+OPENCODE_VERSION=2.5.1
 
 if type mise &>/dev/null; then
   ## install opencode globally in mise environment
